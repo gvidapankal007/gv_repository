@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Git Basics Cheat Sheet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Git Basics Cheat Sheet</h1>
+    <p>Essential commands and workflow for version control.</p>
+  </header>
+
+  <main>
+    <section class="workflow">
+      <div class="step"><span>1</span> Working Directory</div>
+      <div class="arrow">→</div>
+      <div class="step"><span>2</span> Staging Area (<code>git add</code>)</div>
+      <div class="arrow">→</div>
+      <div class="step"><span>3</span> Local Repo (<code>git commit</code>)</div>
+      <div class="arrow">→</div>
+      <div class="step"><span>4</span> GitHub (<code>git push</code>)</div>
+    </section>
+
+    <section class="controls">
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search commands (e.g., commit, branch, push)..."
+      />
+      <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="setup">Setup</button>
+        <button class="filter-btn" data-category="basics">Staging & Commits</button>
+        <button class="filter-btn" data-category="branching">Branching</button>
+        <button class="filter-btn" data-category="remote">Remote</button>
+      </div>
+    </section>
+
+    <section id="commands-grid" class="grid"></section>
+  </main>
+
+  <footer>
+    <p>Built to practice Git & GitHub basics.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
